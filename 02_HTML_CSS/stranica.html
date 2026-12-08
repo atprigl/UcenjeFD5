@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja prva stranica</title>
+</head>
+<body>
+ Hello world
+</body>
+</html><!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Učenje HTML5 - Osnove strukturiranja weba</title>
+</head>
+<body>
+  <header>
+    <h1>Učenje HTML5</h1>
+    <p>Praktični vodič za razumijevanje strukture i semantike web-stranica.</p>
+    <nav aria-label="Glavna navigacija">
+      <ul>
+        <li><a href="#osnove">Osnove HTML-a</a></li>
+        <li><a href="#semantika">Semantički elementi</a></li>
+        <li><a href="#tablica">Pregled elemenata</a></li>
+        <li><a href="#koraci">Plan učenja</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article id="osnove">
+      <h2>Osnove HTML-a</h2>
+      <p>
+        <strong>HTML</strong> (<abbr title="HyperText Markup Language">HTML</abbr>) označni je jezik kojim se definira struktura i sadržaj web-stranice. Svaki dokument započinje deklaracijom <code>&lt;!DOCTYPE html&gt;</code> koja pregledniku govori da koristi HTML5 standard.
+      </p>
+      <p>
+        Elementi se najčešće sastoje od početne oznake (npr. <code>&lt;p&gt;</code>), sadržaja i završne oznake (npr. <code>&lt;/p&gt;</code>), dok neki elementi, poput <code>&lt;meta&gt;</code> ili <code>&lt;br&gt;</code>, nemaju sadržaj ni završnu oznaku.
+      </p>
+    </article>
+
+    <section id="semantika">
+      <h2>Semantički elementi</h2>
+      <p>
+        Semantičke oznake jasno opisuju ulogu sadržaja i poboljšavaju pristupačnost te optimizaciju za tražilice:
+      </p>
+      <ul>
+        <li><code>&lt;header&gt;</code> - zaglavlje stranice ili pojedine sekcije.</li>
+        <li><code>&lt;nav&gt;</code> - skupina navigacijskih poveznica.</li>
+        <li><code>&lt;main&gt;</code> - glavni, jedinstveni sadržaj dokumenta.</li>
+        <li><code>&lt;article&gt;</code> - samostalna cjelina koja ima smisla i izvan konteksta stranice.</li>
+        <li><code>&lt;section&gt;</code> - tematska skupina sadržaja, obično s vlastitim naslovom.</li>
+        <li><code>&lt;footer&gt;</code> - podnožje stranice ili sekcije.</li>
+      </ul>
+    </section>
+
+    <section id="tablica">
+      <h2>Pregled korisnih HTML5 elemenata</h2>
+      <table>
+        <caption>Osnovni elementi za tekst, popise i podatke</caption>
+        <thead>
+          <tr>
+            <th scope="col">Element</th>
+            <th scope="col">Namjena</th>
+            <th scope="col">Primjer upotrebe</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>&lt;h1&gt;</code> - <code>&lt;h6&gt;</code></td>
+            <td>Hijerarhija naslova i podnaslova</td>
+            <td>Glavni naslov stranice i naslovi poglavlja</td>
+          </tr>
+          <tr>
+            <td><code>&lt;a&gt;</code></td>
+            <td>Hiperveza prema drugoj stranici ili sekciji</td>
+            <td>Navigacija i vanjske reference</td>
+          </tr>
+          <tr>
+            <td><code>&lt;code&gt;</code> i <code>&lt;pre&gt;</code></td>
+            <td>Prikaz programskog ili označnog koda</td>
+            <td>Primjeri HTML oznaka u tekstu</td>
+          </tr>
+          <tr>
+            <td><code>&lt;table&gt;</code></td>
+            <td>Tablični prikaz strukturiranih podataka</td>
+            <td>Usporedbe, rasporedi i popisi</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="koraci">
+      <h2>Plan učenja</h2>
+      <ol>
+        <li>Savladajte osnovni kostur dokumenta i rad s naslovima, odlomcima i poveznicama.</li>
+        <li>Naučite koristiti semantičke elemente umjesto generičkih blokova gdje god je to smisleno.</li>
+        <li>Vježbajte izradu tablica i obrazaca uz osnovne atribute pristupačnosti.</li>
+        <li>Provjerite valjanost koda pomoću alata W3C Markup Validation Service i ispravite sve greške.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Savjet za vježbu: kopirajte ovaj kod u datoteku <code>index.html</code> i otvorite ga u web-pregledniku.</p>
+    <p><small>Stranica napisana u čistom HTML5 bez upotrebe CSS-a.</small></p>
+  </footer>
+</body>
+</html>
