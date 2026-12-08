@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <!-- meta oznake s atributima charset, name i content -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vježba osnovnih HTML5 oznaka i atributa">
+    <title>Moj prvi HTML5 dokument</title>
+</head>
+<body>
+    <header></header>
+
+    <!-- ZAGLAVLJE I NAVIGACIJA (Semantičke oznake) -->
+    <header id="vrh-stranice">
+        <h1>Dobrodošli na moju HTML5 vježbu</h1>
+        <p>Učimo <strong>strukturu weba</strong> bez korištenja <em>CSS-a</em>.</p>
+        
+        <nav>
+            <!-- Sidrene poveznice (anchor links) pomoću atributa href i id -->
+            <a href="#o-meni">O meni</a> | 
+            <a href="#resursi">Korisni resursi</a> | 
+            <a href="#kontakt">Kontakt forma</a>
+        </nav>
+    </header>
+
+    <hr> <!-- Horizontalna crta za vizualno odvajanje cjelina -->
+
+    <!-- GLAVNI SADRŽAJ -->
+    <main>
+
+        <!-- 1. SEKCIJA: Tekst, slike i atributi -->
+        <section id="o-meni">
+            <h2>1. Tekstualne oznake i slike</h2>
+            <p>
+                HTML koristi <b>oznake</b> (tagove) za označavanje sadržaja, a 
+                <mark>atributi</mark> daju tim oznakama dodatne informacije.
+            </p>
+            
+            <!-- Oznaka img sa standardnim atributima: src, alt, width, height, title -->
+            <img src="https://via.placeholder.com/400x200.png?text=Primjer+HTML5+Slike" 
+                 alt="Prikaz zamjenske slike dimenzija 400 puta 200 piksela" 
+                 width="400" 
+                 height="200" 
+                 title="Zadrži miš ovdje da vidiš title atribut">
+            
+            <p><small>Napomena: Ako se slika ne učita, prikazat će se tekst iz <code>alt</code> atributa.</small></p>
+        </section>
+
+        <hr>
+
+        <!-- 2. SEKCIJA: Liste i poveznice (linkovi) -->
+        <section id="resursi">
+            <h2>2. Liste i vanjske poveznice</h2>
+            
+            <h3>Neuređena lista (Unordered List)</h3>
+            <ul>
+                <li>
+                    <!-- Atribut target="_blank" otvara link u novoj kartici, rel="noopener" je za sigurnost -->
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">
+                        MDN Web Docs (Dokumentacija)
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">
+                        W3Schools HTML vodič
+                    </a>
+                </li>
+            </ul>
+
+            <h3>Uređena lista (Ordered List) s atributom type</h3>
+            <ol type="A">
+                <li>Napiši HTML kod u uređivaču (npr. VS Code)</li>
+                <li>Spremi datoteku s nastavkom <code>.html</code></li>
+                <li>Otvori datoteku u web pregledniku</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- 3. SEKCIJA: Tablica s atributom border -->
+        <section>
+            <h2>3. Jednostavna tablica</h2>
+            <!-- Atribut border="1" ovdje služi samo da se vide rubovi bez CSS-a -->
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Oznaka (Tag)</th>
+                        <th>Česti atributi</th>
+                        <th>Svrha</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>&lt;a&gt;</code></td>
+                        <td><code>href</code>, <code>target</code></td>
+                        <td>Stvaranje poveznice (linka)</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;img&gt;</code></td>
+                        <td><code>src</code>, <code>alt</code>, <code>width</code></td>
+                        <td>Umetanje slike</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;input&gt;</code></td>
+                        <td><code>type</code>, <code>placeholder</code>, <code>required</code></td>
+                        <td>Polje za unos podataka</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- 4. SEKCIJA: Obrasci (Forme) i atributi unosa -->
+        <section id="kontakt">
+            <h2>4. Interaktivni obrazac (Forma)</h2>
+            <form action="#" method="post">
+                
+                <!-- Povezivanje labele i inputa pomoću atributa for i id -->
+                <p>
+                    <label for="ime">Vaše ime:</label><br>
+                    <input type="text" id="ime" name="ime" placeholder="Unesite ime" required>
+                </p>
+
+                <p>
+                    <label for="email">E-mail adresa:</label><br>
+                    <input type="email" id="email" name="email" placeholder="primjer@domena.hr" required>
+                </p>
+
+                <p>
+                    <label for="razina">Trenutna razina znanja:</label><br>
+                    <select id="razina" name="razina">
+                        <option value="pocetnik" selected>Početnik</option>
+                        <option value="srednja">Srednja razina</option>
+                        <option value="napredni">Napredni</option>
+                    </select>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="uvjeti" name="uvjeti" required>
+                    <label for="uvjeti">Slažem se s uvjetima korištenja</label>
+                </p>
+
+                <p>
+                    <label for="poruka">Kratka poruka:</label><br>
+                    <textarea id="poruka" name="poruka" rows="4" cols="40" placeholder="Napišite komentar..."></textarea>
+                </p>
+
+                <button type="submit">Pošalji podatke</button>
+                <button type="reset">Očisti obrazac</button>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- PODNOŽJE -->
+    <footer>
+        <p>&copy; 2026 Vježba iz HTML5. <a href="#vrh-stranice">Povratak na vrh &uarr;</a></p>
+    </footer>
+
+</body>
+</html>
