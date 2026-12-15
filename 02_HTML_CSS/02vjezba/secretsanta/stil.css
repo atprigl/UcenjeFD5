@@ -1,0 +1,76 @@
+
+        /* Osnovni stilovi i pozadina */
+        body {
+            background-color: #FDFBF7;
+            background-image: radial-gradient(#E5E7EB 1px, transparent 1px);
+            background-size: 24px 24px;
+            color: #1E293B;
+            overflow-x: hidden;
+        }
+
+        /* Animacija snijega u pozadini */
+        #snow-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Glavni sadržaj iznad snijega */
+        .app-container {
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Animacija kuverte / poklona u Pass-and-Play načinu */
+        .gift-box-container {
+            perspective: 1000px;
+        }
+
+        .gift-card {
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform-style: preserve-3d;
+        }
+
+        .gift-card.flipped {
+            transform: rotateY(180deg);
+        }
+
+        .gift-front, .gift-back {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        .gift-back {
+            transform: rotateY(180deg);
+        }
+
+        /* Blago pulsiranje za gumbe */
+        @keyframes softPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+        .animate-soft-pulse:hover {
+            animation: softPulse 2s infinite;
+        }
+
+        /* Prilagođeni scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F1F5F9;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94A3B8;
+        }
+    
