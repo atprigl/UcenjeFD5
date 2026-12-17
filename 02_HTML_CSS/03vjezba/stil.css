@@ -1,0 +1,154 @@
+
+        /* Osnovno stiliziranje stranice */
+        body {
+            color: #1f2937;
+            visibility: visible;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            font-variant: normal;
+            font-kerning: auto;
+            font-language-override: normal;
+            font-optical-sizing: auto;
+            font-palette: normal;
+            font-size-adjust: none;
+            font-smooth: auto;
+            font-stretch: normal;
+            font-synthesis: weight style small-caps;
+            font-synthesis-small-caps: auto;
+            font-synthesis-style: auto;
+            font-synthesis-weight: auto;
+            font-variant-alternates: normal;
+            font-variant-caps: normal;
+            font-variant-east-asian: normal;
+            font-variant-emoji: text;
+            font-variant-ligatures: normal;
+            font-variant-numeric: oldstyle-nums;
+            font-variant-position: normal;
+            font-variation-settings: normal;
+            text-align: left;
+            text-align-last: auto;
+            text-rendering: optimizeLegibility;
+            line-height: 1.6;
+            letter-spacing: 0.2px;
+            word-spacing: 1px;
+            text-wrap: wrap;
+            text-wrap-mode: wrap;
+            text-wrap-style: auto;
+            direction: ltr;
+            unicode-bidi: normal;
+            writing-mode: horizontal-tb;
+            background-color: #f4f7f9;
+            margin: 0 auto;
+            max-width: 900px;
+            padding: 30px;
+        }
+
+        .naslovna-grupa {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font: bold 2.6rem/1.2 "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            color: #0f3d68;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 4px rgba(15, 61, 104, 0.2);
+            letter-spacing: 2px;
+            text-wrap-style: balance;
+        }
+
+        h2 {
+            color: #1d5b96;
+            text-decoration: underline;
+            text-decoration-color: #d97706;
+            text-decoration-line: underline;
+            text-decoration-skip-ink: auto;
+            text-decoration-style: solid;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 6px;
+            text-underline-position: under;
+        }
+
+        h3 {
+            color: #2b4c7e;
+            font-variant-caps: small-caps;
+        }
+
+        h4 {
+            color: #374151;
+            font-style: italic;
+        }
+
+        h5 {
+            color: #4b5563;
+            letter-spacing: 1px;
+        }
+
+        h6 {
+            color: #6b7280;
+            text-align: right;
+            text-align-last: right;
+        }
+
+        p {
+            text-indent: 25px;
+            text-align: justify;
+            text-justify: inter-word;
+            hyphens: auto;
+            hyphenate-character: "-";
+            hyphenate-limit-chars: 6 3 2;
+            word-break: normal;
+            line-break: auto;
+            hanging-punctuation: first;
+            text-autospace: normal;
+        }
+
+        .pocetno-slovo {
+            initial-letter: 2;
+            color: #0f3d68;
+            font-weight: bold;
+        }
+
+        .naglasak {
+            text-emphasis: filled circle #d97706;
+            text-emphasis-color: #d97706;
+            text-emphasis-position: over right;
+            text-emphasis-style: dot;
+        }
+
+        .kratki-ispis {
+            white-space: nowrap;
+            white-space-collapse: collapse;
+            text-overflow: ellipsis;
+            overflow: hidden;
+            max-width: 100%;
+            display: block;
+            text-box: trim-both cap alphabetic;
+            text-box-edge: cap alphabetic;
+            text-box-trim: trim-both;
+        }
+
+        .vertikalni-tekst {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            color: #0f3d68;
+            font-weight: bold;
+            float: right;
+            padding: 10px;
+            margin-left: 15px;
+            border-left: 2px solid #d97706;
+        }
+
+        pre {
+            white-space: pre-wrap;
+            background-color: #e5e7eb;
+            padding: 12px;
+            border-radius: 6px;
+        }
+
+        .skriveno {
+            visibility: hidden;
+        }
+    
