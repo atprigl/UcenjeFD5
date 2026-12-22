@@ -1,0 +1,104 @@
+body{
+    background-color: antiquewhite;
+}
+
+.desno{
+    float: left;
+}
+
+.clear{
+    clear:both;
+}
+
+#izbornik{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+  
+}
+
+#izbornik > li{
+    /* border: 1px solid blue; */
+    padding: 20px;
+
+}
+
+
+#izbornik > li > a {
+    text-decoration: none;
+    color: black;
+    font-family: sans-serif;
+    padding-bottom: 10px;
+}
+
+#izbornik > li > a:hover{
+    border-bottom: 4px solid orange;
+}
+
+/* AI CSS za primjer float */
+
+.kutija {
+      float: left;          /* Gura element ulijevo, a tekst ga omata s desne strane */
+      width: 120px;
+      height: 120px;
+      background-color: #3498db;
+      color: white;
+      margin-right: 15px;   /* Razmak između kutije i teksta */
+      margin-bottom: 10px;
+      text-align: center;
+      line-height: 120px;   /* Vertikalno centriranje teksta */
+    }
+
+    .ispod {
+      clear: both;          /* Prekida float – ovaj tekst ide obavezno ispod */
+      background-color: #eee;
+      padding: 10px;
+    }
+
+    /* AI PRIMJER ZA FLEX */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, sans-serif;
+    }
+
+    .navbar {
+      display: flex;                 /* Aktivira Flexbox */
+      justify-content: space-between;/* Logo lijevo, linkovi desno */
+      align-items: center;           /* Vertikalno centriranje */
+      flex-wrap: wrap;               /* Prelom u novi red ako nema mjesta */
+      gap: 16px;                     /* Razmak između elemenata */
+      padding: 16px 24px;
+      background-color: #1e293b;
+      color: #ffffff;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .nav-links {
+      display: flex;                 /* Linkovi u jednom redu */
+      gap: 20px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #e2e8f0;
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
+    .nav-links a:hover {
+      background-color: #334155;
+    }
+
