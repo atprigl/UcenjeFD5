@@ -1,0 +1,178 @@
+ /* Osnovne postavke i boje */
+        :root {
+            --crvena: #c0392b;
+            --tamno-zelena: #1e4d2b;
+            --zlatna: #d4af37;
+            --snjeg-bijela: #f8f9fa;
+            --tekst: #2c3e50;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #eaf2f8;
+            color: var(--tekst);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        /* GLAVNI CSS GRID KONTEJNER */
+        .grid-container {
+            display: grid;
+            /* Definiramo 3 stupca za desktop */
+            grid-template-columns: 1fr 2fr 1fr;
+            /* Imenujemo područja radi preglednosti */
+            grid-template-areas: 
+                "header  header  header"
+                "sidebar main    main"
+                "card1   card2   card3"
+                "footer  footer  footer";
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Stil zajednički za sve blokove */
+        .grid-item {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-top: 4px solid var(--zlatna);
+        }
+
+        /* 1. ZAGLAVLJE */
+        header {
+            grid-area: header;
+            background: linear-gradient(135deg, var(--crvena), #922b21);
+            color: white;
+            text-align: center;
+            border-top: none;
+            border-bottom: 5px solid var(--zlatna);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        /* 2. BOČNI IZBORNIK (SIDEBAR) */
+        aside {
+            grid-area: sidebar;
+            background-color: var(--tamno-zelena);
+            color: white;
+            border-top: 4px solid var(--zlatna);
+        }
+
+        aside h3 {
+            color: var(--zlatna);
+            margin-bottom: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            padding-bottom: 8px;
+        }
+
+        aside ul {
+            list-style: none;
+        }
+
+        aside li {
+            padding: 8px 0;
+            border-bottom: 1px dashed rgba(255,255,255,0.1);
+        }
+
+        /* 3. GLAVNI SADRŽAJ */
+        main {
+            grid-area: main;
+            display: grid;
+            place-items: center;
+            text-align: center;
+            background: linear-gradient(to bottom, #ffffff, #fdfefe);
+        }
+
+        main h2 {
+            color: var(--crvena);
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        .countdown-box {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .time-unit {
+            background: var(--tamno-zelena);
+            color: white;
+            padding: 15px 10px;
+            border-radius: 8px;
+            border: 2px solid var(--zlatna);
+        }
+
+        .time-unit span {
+            display: block;
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--zlatna);
+        }
+
+        /* 4. TRI KARTICE */
+        .card-1 { grid-area: card1; }
+        .card-2 { grid-area: card2; }
+        .card-3 { grid-area: card3; }
+
+        .card h3 {
+            color: var(--tamno-zelena);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* 5. PODNOŽJE */
+        footer {
+            grid-area: footer;
+            background: #2c3e50;
+            color: var(--snjeg-bijela);
+            text-align: center;
+            border-top: 4px solid var(--crvena);
+        }
+
+        /* RESPONZIVNOST (Za tablete i mobitele) */
+        @media (max-width: 900px) {
+            .grid-container {
+                grid-template-columns: 1fr 1fr;
+                grid-template-areas: 
+                    "header  header"
+                    "main    main"
+                    "sidebar card1"
+                    "card2   card3"
+                    "footer  footer";
+            }
+        }
+
+        @media (max-width: 600px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+                grid-template-areas: 
+                    "header"
+                    "main"
+                    "sidebar"
+                    "card1"
+                    "card2"
+                    "card3"
+                    "footer";
+            }
+            .countdown-box {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }

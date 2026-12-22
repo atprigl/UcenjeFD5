@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sretan Božić - CSS Grid</title>
+    <link rel="stylesheet" href="AIbozic.css">
+    <style>
+       
+    </style>
+</head>
+<body>
+
+    <div class="grid-container">
+        <!-- Zaglavlje -->
+        <header class="grid-item">
+            <h1>🎄 Sretan i blagoslovljen Božić! 🎄</h1>
+            <p>Dobrodošli na blagdansku stranicu izrađenu uz pomoć CSS Grida</p>
+        </header>
+
+        <!-- Bočni izbornik -->
+        <aside class="grid-item">
+            <h3>Božićni popis</h3>
+            <ul>
+                <li>🎁 Zamotati poklone</li>
+                <li>🍪 Ispeći medenjake i vanilin kiflice</li>
+                <li>🎄 Okititi bor</li>
+                <li>✨ Upaliti lampice</li>
+                <li>🎶 Poslušati božićne pjesme</li>
+            </ul>
+        </aside>
+
+        <!-- Glavni dio s odbrojavanjem -->
+        <main class="grid-item">
+            <h2>Odbrojavanje do Božića</h2>
+            <p>Uživajte u čaroliji blagdana s obitelji i prijateljima.</p>
+            
+            <div class="countdown-box" id="countdown">
+                <div class="time-unit"><span id="days">0</span>Dana</div>
+                <div class="time-unit"><span id="hours">0</span>Sati</div>
+                <div class="time-unit"><span id="minutes">0</span>Minuta</div>
+                <div class="time-unit"><span id="seconds">0</span>Sekundi</div>
+            </div>
+        </main>
+
+        <!-- Kartica 1 -->
+        <section class="grid-item card card-1">
+            <h3>❄️ Tradicija</h3>
+            <p>Paljenje adventskih svijeća, sijanje božićne pšenice i odlazak na polnoćku najljepši su običaji koji nas okupljaju svake godine.</p>
+        </section>
+
+        <!-- Kartica 2 -->
+        <section class="grid-item card card-2">
+            <h3>🍪 Kolači</h3>
+            <p>Miris cimeta, vanilije, klinčića i svježe pečenih orehnjača stvara toplinu doma kojoj se svi najviše raduju.</p>
+        </section>
+
+        <!-- Kartica 3 -->
+        <section class="grid-item card card-3">
+            <h3>🎵 Glazba</h3>
+            <p>Od tradicionalnih hrvatskih napjeva poput "Radujte se narodi" do modernih klasika – glazba podiže blagdansko raspoloženje.</p>
+        </section>
+
+        <!-- Podnožje -->
+        <footer class="grid-item">
+            <p>&copy; 2026 Božićna CSS Grid Stranica | Sretne blagdane!</p>
+        </footer>
+    </div>
+
+    <!-- Kratka skripta za odbrojavanje do 25. prosinca -->
+    <script>
+        function azurirajOdbrojavanje() {
+            const sad = new Date();
+            let bozicGodina = sad.getFullYear();
+            // Ako je 25. prosinca već prošao ove godine, odbrojavaj do sljedeće
+            if (sad.getMonth() === 11 && sad.getDate() > 25) {
+                bozicGodina++;
+            }
+            const bozic = new Date(bozicGodina, 11, 25, 0, 0, 0);
+            const razlika = bozic - sad;
+
+            if (razlika <= 0) {
+                document.getElementById('countdown').innerHTML = "<h3 style='grid-column: span 4; color: #c0392b;'>Sretan Božić! 🎁</h3>";
+                return;
+            }
+
+            const dani = Math.floor(razlika / (1000 * 60 * 60 * 24));
+            const sati = Math.floor((razlika / (1000 * 60 * 60)) % 24);
+            const minute = Math.floor((razlika / 1000 / 60) % 60);
+            const sekunde = Math.floor((razlika / 1000) % 60);
+
+            document.getElementById('days').textContent = dani;
+            document.getElementById('hours').textContent = sati;
+            document.getElementById('minutes').textContent = minute;
+            document.getElementById('seconds').textContent = sekunde;
+        }
+
+        azurirajOdbrojavanje();
+        setInterval(azurirajOdbrojavanje, 1000);
+    </script>
+</body>
+</html>
